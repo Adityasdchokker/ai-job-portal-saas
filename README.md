@@ -1,8 +1,10 @@
 # AI Job Portal SaaS
 
-**$2M ARR Projection - AI-Powered Recruitment Platform**
+**AI-Powered Recruitment Platform**
 
 An enterprise SaaS platform that uses AI to match candidates with jobs, reducing hiring time by 70%. Features advanced ML algorithms, real-time notifications, and comprehensive analytics dashboard.
+
+**Live Demo**: [View on GitHub](https://github.com/Adityasdchokker/ai-job-portal-saas) | **Portfolio Project**
 
 ## 🚀 Features
 
